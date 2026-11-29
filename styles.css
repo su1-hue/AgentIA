@@ -259,3 +259,45 @@ h2 span{background:linear-gradient(90deg,#2864ff,#9131ef);-webkit-background-cli
   .faq-grid{grid-template-columns:1fr}
   .faq-item.faq-wide{grid-template-columns:1fr;gap:8px}
 }
+
+/* ── Web Agentia OS ─────────────────────────────────────────── */
+.webos-section{background:var(--navy);color:#fff;padding:100px 0;position:relative;overflow:hidden}
+.webos-section:before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;right:-300px;top:-350px;background:radial-gradient(circle,rgba(40,100,255,.32),transparent 65%)}
+.webos-intro{position:relative;max-width:840px;margin-bottom:54px}
+.webos-intro h2{color:#fff}
+.webos-lead{color:#b6c0d8;font-size:16px;line-height:1.65;margin:20px 0 0}
+.webos-shots{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.webos-frame{margin:0;background:#0b1430;border:1px solid rgba(122,133,190,.22);border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(2,8,25,.5);transition:.25s}
+.webos-frame:hover{transform:translateY(-4px);border-color:rgba(122,133,190,.45)}
+.webos-frame img{display:block;width:100%;height:auto}
+.webos-frame figcaption{padding:13px 16px;font-size:12px;color:#93a0c4;border-top:1px solid rgba(122,133,190,.15)}
+.webos-frame-large{grid-column:1/-1}
+.frame-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(122,133,190,.15)}
+.frame-bar span{width:9px;height:9px;border-radius:50%;background:#39456e}
+.frame-bar span:first-child{background:#ff5f57}
+.frame-bar span:nth-child(2){background:#febc2e}
+.frame-bar span:nth-child(3){background:#28c840}
+.frame-bar em{margin-left:10px;font-style:normal;font-size:10px;letter-spacing:1.5px;color:#6d7aa3}
+.webos-features{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:58px}
+.webos-feature{background:rgba(255,255,255,.035);border:1px solid rgba(122,133,190,.2);border-radius:16px;padding:24px;transition:.25s}
+.webos-feature:hover{background:rgba(255,255,255,.06);border-color:rgba(122,133,190,.45)}
+.webos-feature-icon{font-size:22px;color:#7d9bff;height:30px}
+.webos-feature h3{font-size:15px;margin:0 0 8px;color:#fff}
+.webos-feature p{font-size:12.5px;color:#9aa6c8;margin:0;line-height:1.55}
+.webos-why{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;margin-top:80px}
+.webos-why-copy h3{font-size:clamp(26px,3vw,36px);line-height:1.12;letter-spacing:-1.2px;margin:0 0 18px;color:#fff}
+.webos-why-copy h3 span{background:linear-gradient(90deg,#32a6ff,#ad3aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.webos-why-copy p{font-size:14.5px;color:#b6c0d8;line-height:1.65;margin:0 0 16px}
+.webos-why-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.webos-stat{background:rgba(255,255,255,.04);border:1px solid rgba(122,133,190,.22);border-radius:14px;padding:20px}
+.webos-stat strong{display:block;font-size:30px;letter-spacing:-1px;background:linear-gradient(90deg,#32a6ff,#ad3aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.webos-stat span{font-size:11.5px;color:#9aa6c8;line-height:1.45;display:block;margin-top:6px}
+.webos-banner{position:relative;margin-top:80px;text-align:center;padding:44px 30px;border-radius:18px;background:linear-gradient(115deg,rgba(36,93,255,.16),rgba(122,47,240,.16));border:1px solid rgba(122,133,190,.3)}
+.webos-banner p{font-size:clamp(24px,3.2vw,40px);letter-spacing:-1.5px;margin:0;font-weight:800;background:linear-gradient(90deg,#32a6ff,#ad3aff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.webos-banner span{display:block;margin-top:12px;color:#b6c0d8;font-size:14px}
+@media (max-width:900px){
+  .webos-section{padding:70px 0}
+  .webos-features{grid-template-columns:1fr;margin-top:40px}
+  .webos-why{grid-template-columns:1fr;gap:30px;margin-top:50px}
+  .webos-banner{margin-top:50px;padding:34px 20px}
+}
