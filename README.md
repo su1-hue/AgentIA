@@ -16,7 +16,6 @@ Website for Agentia, built with React, Vite, TypeScript and Tailwind CSS.
 
 ```bash
 npm install
-cp .env.example .env.local   # then set GEMINI_API_KEY
 npm run dev                  # dev server on http://localhost:3000
 ```
 
