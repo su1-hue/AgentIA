@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Agentia Website
 
-# Run and deploy your AI Studio app
+Website for Agentia, built with React, Vite, TypeScript and Tailwind CSS.
 
-This contains everything you need to run your app locally.
+## Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/f3bd3069-6f05-4692-a3c0-a41661f5b809
+- [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org)
+- [Vite 8](https://vite.dev/) (dev server & bundler)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [@google/genai](https://github.com/googleapis/js-genai) (Gemini API)
+- Express (server-side helpers)
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+**Prerequisite:** Node.js
 
+```bash
+npm install
+cp .env.example .env.local   # then set GEMINI_API_KEY
+npm run dev                  # dev server on http://localhost:3000
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Scripts
+
+| Command           | Description                          |
+| ----------------- | ------------------------------------ |
+| `npm run dev`     | Start the Vite dev server (port 3000)|
+| `npm run build`   | Production build to `dist/`          |
+| `npm run preview` | Preview the production build         |
+| `npm run lint`    | Type-check with `tsc --noEmit`       |
