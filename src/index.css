@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b1017;
+  color: #f1f5f9;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+.scene-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100lvh;
+  object-fit: cover;
+  object-position: 50% 50%;
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (max-aspect-ratio: 11/8) {
+  .scene-layer {
+    object-position: 86% 50%;
+  }
+}
+
+@media (max-aspect-ratio: 3/5) {
+  .scene-layer {
+    object-position: 84% 48%;
+  }
+}
+
+.hero-frame {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-aspect-wrapper {
+  position: relative;
+  width: min(100%, calc(100svh * 1555 / 868));
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 1555 / 868;
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%),
+    linear-gradient(
+      to bottom,
+      black 0%,
+      black 60%,
+      rgba(0, 0, 0, 0.85) 70%,
+      rgba(0, 0, 0, 0.55) 80%,
+      rgba(0, 0, 0, 0.2) 90%,
+      transparent 100%
+    );
+  mask-image:
+    linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%),
+    linear-gradient(
+      to bottom,
+      black 0%,
+      black 60%,
+      rgba(0, 0, 0, 0.85) 70%,
+      rgba(0, 0, 0, 0.55) 80%,
+      rgba(0, 0, 0, 0.2) 90%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+@media (min-aspect-ratio: 1555/868) {
+  .hero-aspect-wrapper {
+    -webkit-mask-image:
+      linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%),
+      linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0, 0, 0, 0.85) 70%,
+        rgba(0, 0, 0, 0.55) 80%,
+        rgba(0, 0, 0, 0.2) 90%,
+        transparent 100%
+      );
+    mask-image:
+      linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%),
+      linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        rgba(0, 0, 0, 0.85) 70%,
+        rgba(0, 0, 0, 0.55) 80%,
+        rgba(0, 0, 0, 0.2) 90%,
+        transparent 100%
+      );
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  user-select: none;
+  pointer-events: none;
+}
+
+.text-column {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 800px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 32px);
+}
+
+@media (max-width: 1024px), (orientation: portrait) {
+  .hero-frame {
+    display: block;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .hero-aspect-wrapper {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      black 0%,
+      black 80%,
+      rgba(0, 0, 0, 0.7) 87%,
+      rgba(0, 0, 0, 0.3) 94%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      black 0%,
+      black 80%,
+      rgba(0, 0, 0, 0.7) 87%,
+      rgba(0, 0, 0, 0.3) 94%,
+      transparent 100%
+    );
+    -webkit-mask-composite: source-over;
+    mask-composite: add;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .text-column {
+    margin-top: 0;
+    padding-top: 16px;
+  }
+}
+
+.editorial-heading {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  line-height: 1.2;
+  text-wrap: balance;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.75);
+}
+
+.editorial-body {
+  font-size: clamp(1rem, 1rem + 0.25vw, 1.125rem);
+  line-height: 1.85;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.8);
+}
